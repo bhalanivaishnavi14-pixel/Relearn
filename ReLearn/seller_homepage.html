@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seller Dashboard</title>
+<link rel="stylesheet" href="frontend/assets/css/dashboard.css">
+<style>
+/* Tabs style */
+.tabs {
+  display: flex;
+  justify-content: flex-start;
+  background: #fff;
+  border-bottom: 2px solid #ddd;
+  margin-bottom: 10px;
+}
+.tab {
+  padding: 10px 20px;
+  cursor: pointer;
+  border-right: 1px solid #ddd;
+  color: #6c5ce7;
+  font-weight: bold;
+}
+.tab.active {
+  background: #6c5ce7;
+  color: white;
+}
+.section { display: none; }
+.section.active { display: block; }
+</style>
+</head>
+<body>
+  <header class="navbar">
+  <div class="nav-left">
+    <img src="assets/images/logo.png" alt="ReLearn Logo" class="logo">
+    <span class="brand-name">ReLearn</span>
+  </div>
+
+  <div class="nav-right">
+    <span id="seller-email"></span>
+    <button id="logoutBtn">Logout</button>
+  </div>
+</header>
+
+
+<!-- Tabs -->
+<div class="tabs">
+  <div class="tab active" data-target="myListings">Listings</div>
+  <div class="tab" data-target="popularList">Popular</div>
+  <div class="tab" data-target="soldOutList">Sold</div>
+  <div class="tab" data-target="addBook">Add Book</div>
+  <div class="tab" data-target="chatSection">Chat</div>
+</div>
+
+<section class="card section active" id="myListings"></section>
+<section class="card section" id="popularList"></section>
+<section class="card section" id="soldOutList"></section>
+<section class="card section" id="addBook"></section>
+<section class="card section" id="chatSection"></section>
+
+
+<main class="dashboard-container">
+  <section class="card section active" id="myListings">
+    <h3>My Listings</h3>
+    <ul id="listingList"></ul>
+  </section>
+
+  <section class="card section" id="popularList">
+    <h3>Most Popular Books</h3>
+    <ul id="popularListUL"></ul>
+  </section>
+
+  <section class="card section" id="soldOutList">
+    <h3>Sold Out Books</h3>
+    <ul id="soldOutUL"></ul>
+  </section>
+
+  <section class="card section" id="addBook">
+    <h3>Add New Book</h3>
+    <form id="addBookForm">
+      <input type="text" id="bookName" placeholder="Book Name" required>
+      <input type="number" id="bookPrice" placeholder="Price" required>
+      <input type="text" id="bookCategory" placeholder="Category" required>
+      <input type="file" id="bookImage" accept="image/*" required>
+      <button type="submit">Add Book</button>
+    </form>
+  </section>
+
+  <section class="card section" id="chatSection">
+    <h3>Chat with Buyers</h3>
+    <div id="chatBox" style="height:200px; overflow-y:auto; border:1px solid #ccc; padding:10px; margin-bottom:10px;"></div>
+    <input type="text" id="chatMessage" placeholder="Type a message">
+    <button id="sendMsg">Send</button>
+  </section>
+</main>
+
+<script type="module" src="frontend/assets/js/seller_dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,277 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f5f6fa;
+  color: #2d3436;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #6c5ce7;
+  padding: 10px 20px;
+  color: white;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.navbar .brand {
+  display: flex;
+  align-items: center;
+}
+
+.navbar .logo {
+  font-weight: bold;
+  font-size: 28px;
+  margin-right: 10px;
+}
+
+.navbar .title {
+  font-size: 22px;
+}
+
+.navbar .nav-links {
+  display: flex;
+  align-items: center;
+}
+
+.navbar .nav-links span {
+  margin-right: 15px;
+  font-weight: bold;
+}
+
+.navbar .nav-links button {
+  background-color: #fff;
+  color: #6c5ce7;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.navbar .nav-links button:hover {
+  background-color: #dfe4ff;
+}
+
+/* Dashboard Container */
+.dashboard-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Cards */
+.card {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+  margin-bottom: 15px;
+  color: #6c5ce7;
+  font-size: 20px;
+}
+
+/* Lists inside cards */
+.card ul {
+  list-style: none;
+  max-height: 200px;
+  overflow-y: auto;
+  padding-left: 10px;
+}
+
+.card ul li {
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+/* Forms inside cards */
+.card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.card form input, .card form select {
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.card form button {
+  padding: 10px;
+  background-color: #6c5ce7;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.card form button:hover {
+  background-color: #5a4cd8;
+}
+
+/* Chat Section */
+#chatBox {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  height: 200px;
+  padding: 10px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+  background-color: #f9f9f9;
+}
+
+#chatBox p {
+  margin-bottom: 6px;
+}
+
+#chatMessage {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+#sendMsg {
+  padding: 8px;
+  background-color: #6c5ce7;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#sendMsg:hover {
+  background-color: #5a4cd8;
+}
+
+/* Buttons & inputs hover effect */
+input:focus, select:focus {
+  outline: none;
+  border-color: #6c5ce7;
+  box-shadow: 0 0 5px rgba(108,92,231,0.5);
+}
+.card ul li img {
+  vertical-align: middle;
+  margin-right: 10px;
+  border-radius: 4px;
+}
+/* Reset */
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: Arial, sans-serif; background:#f5f6fa; color:#2d3436; }
+
+/* Navbar */
+.navbar { display:flex; justify-content:space-between; align-items:center; background:#6c5ce7; padding:10px 20px; color:white; box-shadow:0 4px 6px rgba(0,0,0,0.1);}
+.navbar .brand { display:flex; align-items:center;}
+.navbar .logo { font-weight:bold; font-size:28px; margin-right:10px;}
+.navbar .title { font-size:22px;}
+.navbar .nav-links { display:flex; align-items:center;}
+.navbar .nav-links span { margin-right:15px; font-weight:bold; }
+.navbar .nav-links button { background:#fff; color:#6c5ce7; border:none; padding:6px 12px; border-radius:6px; cursor:pointer; font-weight:bold;}
+.navbar .nav-links button:hover { background:#dfe4ff; }
+
+/* Dashboard grid */
+.dashboard-container { display:grid; grid-template-columns: repeat(auto-fit, minmax(300px,1fr)); gap:20px; padding:20px;}
+
+/* Card */
+.card { background:#fff; padding:20px; border-radius:12px; box-shadow:0 4px 8px rgba(0,0,0,0.08);}
+.card h3 { margin-bottom:15px; color:#6c5ce7; font-size:20px;}
+.card ul { list-style:none; max-height:200px; overflow-y:auto; padding-left:10px; }
+.card ul li { padding:8px 0; border-bottom:1px solid #f0f0f0; display:flex; align-items:center; }
+.card ul li img { width:50px; height:50px; margin-right:10px; border-radius:4px; object-fit:cover; }
+
+/* Forms */
+.card form { display:flex; flex-direction:column; }
+.card form input, .card form select { padding:10px; margin-bottom:10px; border-radius:6px; border:1px solid #ccc;}
+.card form button { padding:10px; background:#6c5ce7; color:white; border:none; border-radius:6px; cursor:pointer; font-weight:bold;}
+.card form button:hover { background:#5a4cd8; }
+
+/* Chat */
+#chatBox { border:1px solid #ccc; border-radius:8px; height:200px; padding:10px; overflow-y:auto; margin-bottom:10px; background:#f9f9f9; }
+#chatBox p { margin-bottom:6px; }
+#chatMessage { width:100%; padding:8px; margin-bottom:6px; border-radius:6px; border:1px solid #ccc; }
+#sendMsg { padding:8px; background:#6c5ce7; color:white; border:none; border-radius:6px; cursor:pointer; }
+#sendMsg:hover { background:#5a4cd8; }
+input:focus, select:focus { outline:none; border-color:#6c5ce7; box-shadow:0 0 5px rgba(108,92,231,0.5);}
+/* === Navbar Styling === */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f7f9fc;
+  padding: 12px 30px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  height: 45px;
+  width: auto;
+  border-radius: 8px;
+}
+
+.brand-name {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.nav-center a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-center a:hover,
+.nav-center a.active-link {
+  color: #6c5ce7; /* Lavender accent */
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#seller-email {
+  color: #555;
+  font-weight: 500;
+}
+
+#logoutBtn {
+  background-color: #6c5ce7;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#logoutBtn:hover {
+  background-color: #5b4dd8;
+}

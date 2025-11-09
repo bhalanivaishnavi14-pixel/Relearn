@@ -1,0 +1,20 @@
+[
+  {
+    "email": "admin@example.com",
+    "password": "Admin123!Example",
+    "role": "admin",
+    "name": "Site Admin"
+  },
+  {
+    "email": "seller@example.com",
+    "password": "Seller123!Example",
+    "role": "seller",
+    "name": "Seller One"
+  },
+  {
+    "email": "buyer@example.com",
+    "password": "Buyer123!Example",
+    "role": "buyer",
+    "name": "Buyer One"
+  }
+]

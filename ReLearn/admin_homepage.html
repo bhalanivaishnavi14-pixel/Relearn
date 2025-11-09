@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="frontend/assets/css/dashboard.css">
+</head>
+<body>
+  <header class="navbar">
+  <div class="nav-left">
+    <img src="assets/images/logo.png" alt="ReLearn Logo" class="logo">
+    <span class="brand-name">ReLearn</span>
+  </div>
+  
+  </nav>
+
+  <div class="brand">
+    <div class="logo">R</div>
+    <div class="title">ReLearn</div>
+  </div>
+  <div class="nav-links">
+    <span id="admin-email"></span>
+    <button id="logoutBtn">Logout</button>
+  </div>
+</header>
+
+<main class="dashboard-container">
+
+  <section class="card" id="allBooks">
+    <h3>All Books</h3>
+    <ul id="allBooksList"></ul>
+  </section>
+
+  <section class="card" id="allUsers">
+    <h3>All Users</h3>
+    <ul id="allUsersList"></ul>
+  </section>
+
+  <section class="card" id="popularBooks">
+    <h3>Most Popular Books</h3>
+    <ul id="popularBooksList"></ul>
+  </section>
+
+  <section class="card" id="salesSection">
+    <h3>Total Sales</h3>
+    <p id="totalSales">0</p>
+  </section>
+
+</main>
+
+<script type="module" src="frontend/assets/js/admin_dashboard.js"></script>
+</body>
+</html>

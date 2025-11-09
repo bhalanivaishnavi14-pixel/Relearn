@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ReLearn - Home</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!--logo-->
+  <header class="navbar">
+  <div class="nav-left">
+    <img src="assets/images/logo.png" alt="ReLearn Logo" class="logo">
+    <span class="brand-name">ReLearn</span>
+  </div>
+ 
+</header>
+
+
+<!-- Firebase -->
+<script src="https://www.gstatic.com/firebasejs/10.5.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.5.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.5.0/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.5.0/firebase-storage-compat.js"></script>
+
+<!-- Your files -->
+<script src="frontend/js/firebase.js"></script>
+<script src="frontend/js/main.js"></script>
+
+
+<!-- Navbar -->
+<div class="navbar">
+  <div class="logo" src="" ></div>
+  <div class="nav-links">
+   
+  </div>
+</div>
+
+<!-- Hero Section -->
+<div class="hero">
+  <h1>Welcome to ReLearn</h1>
+  <p>Discover books, notes, and lab kits from your campus community. Save money, reuse resources, and help your juniors.</p>
+  <button id="getStartedBtn">Get Started</button>
+
+<script>
+  document.getElementById('getStartedBtn').addEventListener('click', function(){
+    window.location.href = 'login.html'; // your login/register page
+  });
+</script>
+
+
+<!-- Book Listings -->
+<div class="grid" id="bookGrid">
+  <!-- JS will inject book cards here -->
+</div>
+
+<footer>
+ &copy;2025 ReLearn
+</footer>
+
+
+
+</body>
+</html>

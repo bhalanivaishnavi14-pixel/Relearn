@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ReLearn — Login</title>
+  <link rel="stylesheet" href="./assets/css/login.css">
+</head>
+<body>
+  <!--logo-->
+  <header class="navbar">
+  <div class="nav-left">
+    <img src="assets/images/logo.png" alt="ReLearn Logo" class="logo">
+    <span class="brand-name">ReLearn</span>
+  </div>
+  
+  </nav>
+
+    <div class="brand">
+      <div class="logo">R</div>
+      <div class="title">ReLearn</div>
+    </div>
+    <div class="nav-links">
+      <a href="signup.html">Sign Up</a>
+    </div>
+  </header>
+
+  <main class="auth-section">
+    <div class="auth-card">
+      <h2>Welcome Back 👋</h2>
+      <p class="subtitle">Login to continue your journey</p>
+
+      <form id="loginForm">
+        <input class="input" id="email" name="email" type="email" placeholder="Email" required>
+        <input class="input" id="password" name="password" type="password" placeholder="Password" required>
+        <button class="btn" type="submit">Login</button>
+      </form>
+
+      <p class="bottom-text">New here? <a href="signup.html">Create an account</a></p>
+    </div>
+  </main>
+
+  <footer>© 2025 ReLearn</footer>
+
+  <script type="module" src="./assets/js/firebase.js"></script>
+  <script type="module" src="./assets/js/login.js"></script>
+</body>
+</html>
